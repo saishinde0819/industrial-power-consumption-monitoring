@@ -1,0 +1,8 @@
+Item,Quantity,Notes
+ESP32 development board,1,Confirm exact variant and ADC pins
+Voltage sensing front-end,1,Must be appropriately rated and isolated for intended application
+Current sensing front-end,1,Select based on current range and isolation requirements
+Regulated isolated low-voltage supply,1,For controller and safe-side electronics
+Fuse and enclosure,As required,Select based on system design and applicable standards
+Terminal blocks and wiring,As required,Use ratings appropriate to the installation
+Reference meter,1,For calibration and validation
